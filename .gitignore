@@ -1,0 +1,73 @@
+##############################
+# IGNORAR ARQIVOS
+##############################
+
+# Ignorar por padrão
+*
+
+##############################
+# PERMITIR ARQUIVOS ESSENCIAIS NA RAIZ
+##############################
+
+!.gitignore
+!README.md
+!README_EN.md
+
+##############################
+# PERMITIR PASTA MODULES
+##############################
+
+# Permitir a pasta Modules e tudo que está dentro
+!Modules/
+!Modules/**/
+!Modules/**/*.dll
+
+# PROIBIR códigos dentro dos módulos (por segurança)
+Modules/**/*.cs
+Modules/**/*.pdb
+Modules/**/*.csproj
+
+# PERMITIR apenas os arquivos do MOD:
+!Modules/**/ModuleInfo.xml
+!Modules/**/SubModule.xml
+!Modules/**/README*.txt
+!Modules/**/ModuleData/
+!Modules/**/ModuleData/**
+!Modules/**/Languages/
+!Modules/**/Languages/**
+
+##############################
+# PROTEGER SRC (SEU CÓDIGO)
+##############################
+
+src/
+src/**
+!src/              # subir a pasta, mas não o conteúdo
+src/**/*.cs
+src/**/*.xml
+src/**/*.json
+src/**/*.dll
+
+##############################
+# IGNORAR COMPILAÇÃO E IDE
+##############################
+
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.tmp
+*.log
+*.cache
+*.pdb
+*.exe
+*.dll
+
+##############################
+# IGNORAR SISTEMA OPERACIONAL
+##############################
+
+Thumbs.db
+desktop.ini
+.DS_Store
